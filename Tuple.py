@@ -1,0 +1,12 @@
+a=()
+print(a)
+a=(12,13,11,14)
+print(a)
+a=(12,13.3,"ali")
+print(a)
+a=("Ahsan",12,(1,2,3))
+print(a)
+print(a[0])
+print(a[2][1])
+for i in(a):
+    print("hello",i)
